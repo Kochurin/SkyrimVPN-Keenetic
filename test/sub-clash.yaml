@@ -1,0 +1,10 @@
+mixed-port: 7890
+proxies:
+  - name: PL
+    type: vless
+    server: pl.example.org
+    port: 443
+  - {name: FI, type: hysteria2, server: fi.example.org, port: 443}
+proxy-groups:
+  - name: X
+    type: select
